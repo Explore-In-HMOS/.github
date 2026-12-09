@@ -2,7 +2,7 @@
 
 # Explore in HarmonyOS
 
-**Open source sample apps, how-to projects and libraries for HarmonyOS wearable development.**
+**Open source sample apps, how-to projects and libraries for HarmonyOS wearable and PC development.**
 
 Every project is a standalone repository you can clone, open in DevEco Studio and run.
 
@@ -19,10 +19,11 @@ Every project is a standalone repository you can clone, open in DevEco Studio an
 | ⌚ **Sample applications**: complete apps such as fitness trackers, games, health and productivity tools | Smart Wearable | ArkTS |
 | 🛠️ **How-to projects**: one focused topic each, from sensors, maps and notifications to security and UI components | Smart Wearable | ArkTS |
 | ⌚ **SportWatch apps and how-tos**: repositories whose name starts with `sportwatch-` | SportWatch (Lite Wearable) | JavaScript |
+| 💻 **PC apps and how-tos**: desktop samples whose name starts with `pc-` | HarmonyOS PC (2in1) | ArkTS, Flutter, Python |
 | 📦 **Libraries**: reusable ArkTS components | Smart Wearable | ArkTS |
 | 📱 **Companion and cross-platform apps**: phone-side apps that talk to the watch | Android, iOS, cross-platform | Kotlin, Swift, Flutter, React Native |
 
-The full, categorized list of 550+ projects lives in **[hmos-index](https://github.com/Explore-In-HMOS/hmos-index)**.
+The full, categorized list of 590+ projects lives in **[hmos-index](https://github.com/Explore-In-HMOS/hmos-index)**.
 
 ### Useful links
 
