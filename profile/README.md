@@ -4,6 +4,8 @@
 
 **Open source sample apps, how-to projects and libraries for HarmonyOS wearable and PC development.**
 
+ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS NEXT.
+
 Every project is a standalone repository you can clone, open in DevEco Studio and run.
 
 **[Browse all projects](https://github.com/Explore-In-HMOS/hmos-index)** &nbsp;·&nbsp; **[Getting started](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md)**
