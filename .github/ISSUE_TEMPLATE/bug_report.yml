@@ -1,0 +1,46 @@
+name: Bug report
+description: The project does not build, crashes or behaves unexpectedly.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the project in DevEco Studio
+        2. Run on ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: deveco
+    attributes:
+      label: DevEco Studio version
+      placeholder: e.g. 5.1.0
+  - type: input
+    id: sdk
+    attributes:
+      label: SDK / API level
+      placeholder: e.g. API 18
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Smart wearable (watch)
+        - SportWatch (Lite Wearable)
+        - HarmonyOS PC
+        - Phone or tablet
+        - Emulator
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or logs
+      render: shell

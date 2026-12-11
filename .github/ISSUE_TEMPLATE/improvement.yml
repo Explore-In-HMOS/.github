@@ -1,0 +1,15 @@
+name: Improvement
+description: Suggest a fix to the code, README or screenshots of this project.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: Who would benefit, or what problem it solves.

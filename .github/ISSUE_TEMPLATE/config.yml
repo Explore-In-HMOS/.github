@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Request a new sample
+    url: https://github.com/Explore-In-HMOS/hmos-index/issues
+    about: Suggest an API, kit or scenario for a new sample in hmos-index.
+  - name: Troubleshooting guide
+    url: https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md
+    about: Common build and run errors and how to fix them.
