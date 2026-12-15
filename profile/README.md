@@ -8,7 +8,7 @@ ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS 
 
 Every project is a standalone repository you can clone, open in DevEco Studio and run.
 
-**[Browse all projects](https://github.com/Explore-In-HMOS/hmos-index)** &nbsp;·&nbsp; **[Getting started](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md)**
+**[Browse all projects](https://github.com/Explore-In-HMOS/hmos-index)** &nbsp;·&nbsp; **[Catalog website](https://explore-in-hmos.github.io/)** &nbsp;·&nbsp; **[Getting started](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md)**
 
 </div>
 
@@ -25,7 +25,7 @@ Every project is a standalone repository you can clone, open in DevEco Studio an
 | 📦 **Libraries**: reusable ArkTS components | Smart Wearable | ArkTS |
 | 📱 **Companion and cross-platform apps**: phone-side apps that talk to the watch | Android, iOS, cross-platform | Kotlin, Swift, Flutter, React Native |
 
-The full, categorized list of 590+ projects lives in **[hmos-index](https://github.com/Explore-In-HMOS/hmos-index)**.
+The full, categorized list of 590+ projects lives in **[hmos-index](https://github.com/Explore-In-HMOS/hmos-index)**; the **[catalog website](https://explore-in-hmos.github.io/)** lets you search them by feature, kit and platform.
 
 ### Useful links
 
