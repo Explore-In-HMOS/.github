@@ -8,7 +8,7 @@ ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS 
 
 Every project is a standalone repository you can clone, open in DevEco Studio and run.
 
-**[Browse all projects](https://github.com/Explore-In-HMOS/hmos-index)** &nbsp;·&nbsp; **[Catalog website](https://explore-in-hmos.github.io/)** &nbsp;·&nbsp; **[Getting started](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md)**
+**[Browse all projects](https://github.com/Explore-In-HMOS/hmos-index)** &nbsp;·&nbsp; **[Catalog website](https://explore-in-hmos.github.io/)** &nbsp;·&nbsp; **[Introduction article](https://medium.com/huawei-developers/600-open-source-samples-for-building-harmonyos-apps-24bbb370caf6)** &nbsp;·&nbsp; **[Getting started](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](https://github.com/Explore-In-HMOS/hmos-index/blob/main/docs/TROUBLESHOOTING.md)**
 
 </div>
 
